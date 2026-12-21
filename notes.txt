@@ -1,2 +1,2 @@
-title=local_test
+title=web
 keep=1
