@@ -1,1 +1,2 @@
-title=base\nkeep=1\n
+title=base
+keep=1
