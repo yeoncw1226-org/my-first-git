@@ -1,2 +1,1 @@
-local edit
-github edit
+title=base\nkeep=1\n
